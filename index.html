@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agatha Nabilla Lestari — PhD Student, Microbiology &amp; Infection</title>
+  <meta name="description" content="Final-year PhD student at the Roslin Institute, University of Edinburgh. Host–pathogen interactions, bovine mammary organoids, molecular diagnostics, and transcriptomics.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e6b62'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23f5f2ea' stroke-width='2'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f5f2ea;
+      --surface: #fffdf8;
+      --ink: #172423;
+      --muted: #53625f;
+      --accent: #0e6b62;
+      --accent-strong: #0a514b;
+      --line: #d7d1c2;
+      --shadow: 0 20px 50px rgba(23, 36, 35, 0.08);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --wrap: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 6.5rem;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent-strong); }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -100%;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      background: var(--ink);
+      color: var(--bg);
+      text-decoration: none;
+      border-radius: 0.5rem;
+    }
+
+    .skip-link:focus { top: 1rem; }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 242, 234, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(215, 209, 194, 0.75);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .brand span { color: var(--accent); }
+
+    nav a {
+      margin-left: 1.25rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: var(--accent-strong); }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(3rem, 7vw, 6rem) 0 4rem;
+    }
+
+    .hero-orb {
+      position: absolute;
+      top: -14rem;
+      right: -8rem;
+      width: min(34rem, 70vw);
+      aspect-ratio: 1;
+      border: 1px solid rgba(14, 107, 98, 0.18);
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 35% 35%, rgba(14, 107, 98, 0.16), rgba(14, 107, 98, 0) 62%),
+        radial-gradient(circle at 65% 70%, rgba(180, 140, 60, 0.12), rgba(180, 140, 60, 0) 55%);
+      pointer-events: none;
+    }
+
+    .hero-orb::after {
+      content: "";
+      position: absolute;
+      inset: 18%;
+      border: 1px solid rgba(14, 107, 98, 0.16);
+      border-radius: 50%;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.6fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--accent-strong);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 1.25rem;
+      font-family: var(--serif);
+      font-size: clamp(2.6rem, 6vw, 4.6rem);
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1;
+    }
+
+    .lede {
+      max-width: 48ch;
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+      font-size: clamp(1.1rem, 2vw, 1.32rem);
+      line-height: 1.5;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.15rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: var(--accent-strong); }
+
+    .btn-ghost {
+      border-color: var(--line);
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--muted);
+      background: rgba(255, 253, 248, 0.6);
+    }
+
+    .facts {
+      padding: 1.35rem 1.4rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .facts h2 {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .facts-list {
+      margin: 0;
+    }
+
+    .fact {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 1rem;
+      padding: 0.65rem 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .fact:first-of-type {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .fact dt {
+      color: var(--muted);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .fact dd {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    .section {
+      padding: clamp(3rem, 6vw, 5rem) 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      margin: 0 0 2rem;
+    }
+
+    .section-label {
+      flex: none;
+      color: var(--accent-strong);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .section-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      line-height: 1.1;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(240px, 0.7fr);
+      gap: clamp(2rem, 5vw, 4rem);
+    }
+
+    .about-grid p { color: var(--muted); }
+
+    .about-grid p:first-child { color: var(--ink); }
+
+    .timeline {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .timeline li {
+      display: grid;
+      grid-template-columns: 4.5rem 1fr;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .timeline time {
+      color: var(--muted);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+    }
+
+    .timeline strong {
+      display: block;
+      font-weight: 600;
+    }
+
+    .timeline span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      padding: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    .card .num {
+      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .card h3 {
+      margin: 0.65rem 0 0.55rem;
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .note {
+      margin: 1.5rem 0 0;
+      padding: 1.1rem 1.25rem;
+      background: rgba(255, 253, 248, 0.65);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      color: var(--muted);
+    }
+
+    .pub-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: pub;
+    }
+
+    .pub-list li {
+      counter-increment: pub;
+      display: grid;
+      grid-template-columns: 2.5rem minmax(0, 1fr);
+      gap: 1rem;
+      padding: 1.35rem 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .pub-list li:first-child { border-top: 0; padding-top: 0; }
+
+    .pub-list li::before {
+      content: "0" counter(pub);
+      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 0.95rem;
+    }
+
+    .pub {
+      min-width: 0;
+    }
+
+    .pub-label {
+      margin: 0 0 0.3rem;
+      color: var(--muted);
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .pub-title {
+      margin: 0 0 0.4rem;
+      font-family: var(--serif);
+      font-size: 1.16rem;
+      line-height: 1.3;
+    }
+
+    .pub-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .pub-title a:hover {
+      color: var(--accent-strong);
+      text-decoration: underline;
+    }
+
+    .pub-meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .pub-meta a {
+      color: var(--accent-strong);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .skill-group {
+      padding: 1.4rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    .skill-group h3 {
+      margin: 0 0 0.85rem;
+      color: var(--accent-strong);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .skill-group ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skill-group li {
+      position: relative;
+      margin: 0.45rem 0;
+      color: var(--muted);
+      padding-left: 1.1rem;
+    }
+
+    .skill-group li::before {
+      content: "";
+      position: absolute;
+      top: 0.68em;
+      left: 0;
+      width: 0.4rem;
+      height: 0.4rem;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .contact-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+      gap: 2rem;
+      align-items: center;
+      padding: clamp(2rem, 5vw, 4rem);
+      background: var(--ink);
+      color: var(--bg);
+      border-radius: 22px;
+    }
+
+    .contact-panel h2 {
+      margin: 0 0 0.75rem;
+      color: var(--bg);
+    }
+
+    .contact-panel p {
+      max-width: 46ch;
+      margin: 0 0 1.5rem;
+      color: rgba(245, 242, 234, 0.74);
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-light {
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .btn-light:hover { background: #fff; }
+
+    .btn-ghost-light {
+      border-color: rgba(245, 242, 234, 0.35);
+      color: var(--bg);
+    }
+
+    .btn-ghost-light:hover {
+      border-color: var(--bg);
+      background: rgba(245, 242, 234, 0.08);
+    }
+
+    .contact-aside {
+      padding-left: 1.5rem;
+      border-left: 1px solid rgba(245, 242, 234, 0.25);
+      color: rgba(245, 242, 234, 0.7);
+      font-size: 0.95rem;
+    }
+
+    .contact-aside strong {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--bg);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .site-footer {
+      padding: 2rem 0 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-aside {
+        padding-top: 1.25rem;
+        padding-left: 0;
+        border-top: 1px solid rgba(245, 242, 234, 0.25);
+        border-left: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body { font-size: 1rem; }
+
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      nav a {
+        margin-right: 1rem;
+        margin-left: 0;
+      }
+
+      .fact {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+      }
+
+      .timeline li {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+      }
+
+      .pub { gap: 0.25rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Agatha <span>Lestari</span></a>
+      <nav aria-label="Section">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-orb" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Final-year PhD student · Microbiology &amp; infection</p>
+          <h1 id="hero-title">Agatha Nabilla Lestari</h1>
+          <p class="lede">I study host–pathogen interactions using bovine mammary organoids, with a background in molecular diagnostics, field surveillance, and computational biology.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#research">See my research</a>
+            <a class="btn btn-ghost" href="#publications">Publications</a>
+          </div>
+        </div>
+
+        <aside class="facts" aria-label="At a glance">
+          <h2>At a glance</h2>
+          <dl class="facts-list">
+            <div class="fact">
+              <dt>Role</dt>
+              <dd>Final-year PhD student</dd>
+            </div>
+            <div class="fact">
+              <dt>Institution</dt>
+              <dd>The Roslin Institute, University of Edinburgh</dd>
+            </div>
+            <div class="fact">
+              <dt>Programme</dt>
+              <dd>Wellcome Trust One Health Models of Disease</dd>
+            </div>
+            <div class="fact">
+              <dt>Focus</dt>
+              <dd>Host–pathogen interactions and organoids</dd>
+            </div>
+            <div class="fact">
+              <dt>Based in</dt>
+              <dd>Edinburgh, UK</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-label">01 / About</span>
+          <h2 id="about-title">A bench-to-field, bench-to-computation path</h2>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p>I'm a final-year PhD student at The Roslin Institute, University of Edinburgh, on the Wellcome Trust One Health Models of Disease programme. My research uses bovine mammary organoids to study host–pathogen interactions in a collaborative project between the Roslin Institute and Moredun Research Institute.</p>
+            <p>I started in microbiology at Institut Teknologi Bandung. My final project explored nasopharyngeal carriage and antimicrobial resistance of <em>Haemophilus influenzae</em> in HIV patients in Jakarta. I then completed an MSc in Bioinformatics at the University of Glasgow, focusing on single-cell RNA-seq deconvolution and spatial transcriptomics, and worked as a research assistant in immunology groups before starting my PhD. Before my PhD, I was a senior research assistant on a zoonotic malaria project in North Sumatra, Indonesia.</p>
+            <p>My interests sit at the intersection of wet-lab microbiology, molecular diagnostics, and computational analysis — work that connects laboratory models, field data, and the datasets used to understand infection.</p>
+          </div>
+
+          <ol class="timeline" aria-label="Career and education timeline">
+            <li>
+              <time datetime="2013">2013–2017</time>
+              <div><strong>BSc Microbiology</strong><span>Institut Teknologi Bandung, Indonesia</span></div>
+            </li>
+            <li>
+              <time datetime="2022">Completed 2022</time>
+              <div><strong>MSc Bioinformatics</strong><span>University of Glasgow, UK</span></div>
+            </li>
+            <li>
+              <time datetime="2023">Pre-PhD</time>
+              <div><strong>Senior Research Assistant</strong><span>Zoonotic malaria project, North Sumatra, Indonesia</span></div>
+            </li>
+            <li>
+              <time datetime="2024">Current</time>
+              <div><strong>PhD student</strong><span>The Roslin Institute, University of Edinburgh</span></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-label">02 / Research</span>
+          <h2 id="research-title">Current work and interests</h2>
+        </div>
+
+        <div class="research-grid">
+          <article class="card">
+            <p class="num" aria-hidden="true">01</p>
+            <h3>Organoids &amp; host–pathogen interactions</h3>
+            <p>Using bovine mammary organoids to study host–pathogen interactions in a collaborative Roslin/Moredun project. Organoids provide a controlled, physiologically relevant system for asking how host cells respond to infection.</p>
+          </article>
+
+          <article class="card">
+            <p class="num" aria-hidden="true">02</p>
+            <h3>Molecular diagnostics &amp; zoonotic malaria</h3>
+            <p>Contributed to a field surveillance study in North Sumatra, Indonesia, using ultrasensitive RT-qPCR to detect <em>Plasmodium knowlesi</em>, <em>P. falciparum</em>, and <em>P. vivax</em> in febrile patients and on Mursala Island. The work highlighted submicroscopic infections and the role of molecular diagnostics in malaria surveillance.</p>
+          </article>
+
+          <article class="card">
+            <p class="num" aria-hidden="true">03</p>
+            <h3>Immunology &amp; transcriptomics</h3>
+            <p>Worked on studies of chronic <em>Trypanosoma brucei</em> infection, including the role of γδ T cells in skin inflammation and subcutaneous adipose wasting. My MSc work focused on single-cell RNA-seq deconvolution and spatial transcriptomics.</p>
+          </article>
+        </div>
+
+        <p class="note">I have also co-authored reviews on real-time PCR assay formats and on reference materials for DNA-based diagnostics, reflecting my interest in making molecular tests and their controls more robust.</p>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-label">03 / Publications</span>
+          <h2 id="publications-title">Selected publications</h2>
+        </div>
+
+        <ol class="pub-list">
+          <li>
+            <div class="pub">
+              <div>
+                <p class="pub-label">Journal article · 2026</p>
+                <h3 class="pub-title"><a href="https://doi.org/10.4269/ajtmh.25-0493">Submicroscopic Burden of Zoonotic <em>Plasmodium knowlesi</em> Malaria on Mursala Island and <em>Plasmodium falciparum</em> and <em>Plasmodium vivax</em> Transmission in Mainland North Sumatra, Indonesia</a></h3>
+                <p class="pub-meta">Lubis IND, Permatasari R, Siahaan L, Cahyadi RAD, Nainggolan IRA, Syafutri RD, Sinambela MN, Jauharah S, Lestari A, et al. <em>American Journal of Tropical Medicine and Hygiene</em> 114(2), 292–301. <a href="https://doi.org/10.4269/ajtmh.25-0493">DOI</a></p>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub">
+              <div>
+                <p class="pub-label">Journal article · 2023</p>
+                <h3 class="pub-title"><a href="https://doi.org/10.1038/s41467-023-40962-y">γδ T cells control murine skin inflammation and subcutaneous adipose wasting during chronic <em>Trypanosoma brucei</em> infection</a></h3>
+                <p class="pub-meta">Quintana JF, Sinton MC, Chandrasegaran P, Lestari AN, Heslop R, et al. <em>Nature Communications</em> 14, 5279. <a href="https://doi.org/10.1038/s41467-023-40962-y">DOI</a></p>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub">
+              <div>
+                <p class="pub-label">Journal article · 2020</p>
+                <h3 class="pub-title">Nasopharyngeal carriage and antimicrobial susceptibility profile of <em>Haemophilus influenzae</em> among patients infected with HIV in Jakarta, Indonesia</h3>
+                <p class="pub-meta">Safari D, Lestari AN, Khoeri MM, Tafroji W, Giri-Rachman EA, Harimurti K, Kurniati N. <em>Access Microbiology</em> 2(12), acmi000165 (2020). <a href="https://doi.org/10.1099/acmi.0.000165">DOI / article page</a></p>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub">
+              <div>
+                <p class="pub-label">Review · 2025</p>
+                <h3 class="pub-title"><a href="https://doi.org/10.26554/sti.2025.10.3.660-677">Advancements in Real-Time PCR Technologies: A Comprehensive Review of Probe-Based and Non-Probe-Based Assays for Molecular Diagnostics</a></h3>
+                <p class="pub-meta">Malau J, et al. <em>Science and Technology Indonesia</em> 10(3), 660–677. <a href="https://doi.org/10.26554/sti.2025.10.3.660-677">DOI</a></p>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub">
+              <div>
+                <p class="pub-label">Review · 2025</p>
+                <h3 class="pub-title"><a href="https://doi.org/10.7324/JAPS.2025.211186">Reference materials for DNA-based diagnostics testing; principles, comparative analysis, contemporary applications, and future recommendation in Indonesia</a></h3>
+                <p class="pub-meta">Meilani ND, et al. <em>Journal of Applied Pharmaceutical Sciences</em> 15(03), 086–100. <a href="https://doi.org/10.7324/JAPS.2025.211186">DOI</a></p>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="note">This is a selected list. The full and up-to-date record is on <a href="https://orcid.org/0000-0001-6680-8908">ORCID</a>. I'm happy to discuss my specific contributions to any of these papers.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-label">04 / Skills</span>
+          <h2 id="skills-title">Techniques and interests</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Wet lab &amp; diagnostics</h3>
+            <ul>
+              <li>Microbiology and clinical/resistance microbiology</li>
+              <li>Cell culture and organoid work</li>
+              <li>PCR and RT-qPCR</li>
+              <li>Molecular diagnostics and assay interpretation</li>
+              <li>Field and laboratory surveillance support</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Computational</h3>
+            <ul>
+              <li>Single-cell RNA-seq deconvolution</li>
+              <li>Spatial transcriptomics</li>
+              <li>Sequence and transcriptomic data analysis</li>
+              <li>Interpreting complex experimental datasets</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Research interests</h3>
+            <ul>
+              <li>Host–pathogen interactions</li>
+              <li>Organoid models of infection</li>
+              <li>Zoonotic and vector-borne disease</li>
+              <li>Immunity and inflammation</li>
+              <li>Molecular diagnostics and reference materials</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div>
+            <span class="section-label" style="color: #b9cbc4;">05 / Contact</span>
+            <h2 id="contact-title" style="margin-top: 0.6rem;">Let's talk about research or collaboration</h2>
+            <p>I'm based in Edinburgh, UK, and open to conversations about research collaborations, industry roles, and academic opportunities.</p>
+            <div class="contact-links">
+              <a class="btn btn-light" href="https://orcid.org/0000-0001-6680-8908">ORCID</a>
+              <a class="btn btn-light" href="https://www.linkedin.com/in/agatha-nabilla-lestari">LinkedIn</a>
+              <a class="btn btn-ghost-light" href="https://vet.ed.ac.uk/roslin/research/divisions/bacteriology/lbep/people/agatha-nabilla-lestari">Roslin profile</a>
+            </div>
+            <!-- Add Agatha's preferred email as a mailto: link here when ready. -->
+          </div>
+          <aside class="contact-aside">
+            <strong>Location</strong>
+            Edinburgh, UK
+            <strong style="margin-top: 1rem;">Role</strong>
+            Final-year PhD student
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Agatha Nabilla Lestari</span>
+      <span>Microbiology · Infection · Diagnostics</span>
+    </div>
+  </footer>
+</body>
+</html>
